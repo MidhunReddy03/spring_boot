@@ -1,0 +1,14 @@
+# Maven
+target/
+
+# Local tool downloads
+.tools/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
